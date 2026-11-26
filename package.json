@@ -1,0 +1,26 @@
+{
+  "name": "leaderboard",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm run dev"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ch-Kumar-Kartik/redis-live-leaderboard.git"
+  },
+  "keywords": [],
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Ch-Kumar-Kartik/redis-live-leaderboard/issues"
+  },
+  "homepage": "https://github.com/Ch-Kumar-Kartik/redis-live-leaderboard#readme",
+  "dependencies": {
+    "bullmq": "^6.7.10",
+    "express": "^5.3.0",
+    "ioredis": "^6.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "redis": "^6.4.0"
+  }
+}
